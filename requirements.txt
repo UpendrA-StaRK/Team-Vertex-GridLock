@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+folium
+tqdm
+loguru
+pyyaml
+pathlib2
+pyarrow
+matplotlib
+scipy
+seaborn
+fastapi
+uvicorn
+python-multipart
+shap
